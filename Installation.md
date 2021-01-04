@@ -12,9 +12,21 @@ Follow the steps mentioned below to install and run the project.
 When the installation has been completed you may access the backend with the following credentials. 
 
 ```
+
 User: super@admin.com
 Pass: secret
+
 ```
+
+
+For additional demo data you may use the following command. By using this you can truncate the `posts, categories, tags and comments` table and insert new demo data. `--fresh` option will truncate the tables, without this command new set to data will be inserted only.
+
+```
+
+php artisan starter:insert-demo-data --fresh
+
+```
+
 
 *After creating the new permissions use the following commands to update cashed permissions.*
 
