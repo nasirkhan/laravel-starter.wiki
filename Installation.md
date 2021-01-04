@@ -9,6 +9,13 @@ Follow the steps mentioned below to install and run the project.
 6. Link storage directory: `php artisan storage:link`
 7. You may create a virtualhost entry to access the application or run `php artisan serve` from the project root and visit `http://127.0.0.1:8000`
 
+When the installation has been completed you may access the backend with the following credentials. 
+
+```
+User: super@admin.com
+Pass: secret
+```
+
 *After creating the new permissions use the following commands to update cashed permissions.*
 
 `php artisan cache:forget spatie.permission.cache`
