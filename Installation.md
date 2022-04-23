@@ -31,3 +31,6 @@ php artisan starter:insert-demo-data --fresh
 *After creating the new permissions use the following commands to update cashed permissions.*
 
 `php artisan cache:forget spatie.permission.cache`
+
+## Docker and Laravel Sail
+This project is configured with Laravel Sail (https://laravel.com/docs/9.x/sail). You can use all the docker functionalities here.
