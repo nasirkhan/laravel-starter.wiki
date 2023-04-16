@@ -34,4 +34,4 @@ php artisan starter:insert-demo-data --fresh
 `php artisan cache:forget spatie.permission.cache`
 
 ## Docker and Laravel Sail
-This project is configured with Laravel Sail (https://laravel.com/docs/9.x/sail). You can use all the docker functionalities here.
+This project is configured with Laravel Sail (https://laravel.com/docs/sail). You can use all the docker functionalities here.
