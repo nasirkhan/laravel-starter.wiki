@@ -1,37 +1,42 @@
-Access to different parts of the application is being controlled by Roles and Permissions.
+Access to different parts of the application is controlled by **Roles** and **Permissions**.
 
-In the application seed, we defiled 5 user roles and a set to permissions. We recommend to use these and add additional roles when needed. The default roles are the following, 
+In the application seed, we defined 5 user roles and a set of permissions. We recommend using these and add additional roles when needed. The default roles are the following, 
 
-1. `super admin`: have access to every part of the application, which are restricted by the permissions. 
-2. `administrator`: all the permissions are attached with this role. but you can change if needed.
-3. `manager`: have only `view_backend` permission.
-4. `executive`: same as `manager` role, with one `view_backend` permission. You can added as many permission as needed.
-5. `user`: no permission attached here.
-
-Users with `super admin` role have access to every part of the application. 
-
+1. `super admin` has access to every part of the application. No need to assign any permission to this role. 
+2. `administrator` has all the permissions created initially. For newly created permissions, you need to assign those separately. 
+3. `manager` can view the Admin Backed as `view_backend` permission is included with this role. 
+4. `executive` is the same as the `manager` role, it only has `view_backend` permission.
+5. `user` role does not have any permission attached.
 
 # Create a Role & Permission
 
-There are two different approaches to create role and permissions. One approach is to generate permission sets for all the actions of CRUD operations, another approach is to generate one or multiple permissions and roles using artisan commands. 
+There are two different approaches to creating roles and permissions. One approach is to generate permission sets for all the actions of CRUD operations. Another approach is to generate one or multiple permissions and roles using artisan commands. 
 
 ## Create Permissions for CRUD operation
 
-While extending the application we may need to create new CRUD operations and assign permission to each actions. You can create permissions separately but there is a simple command to generate all of those. There is also an Authorizable class is defined. Generate the permissions and add the Authorizable class to your controller and the application will handle access to each of the actions of the CRUD controller.
+While extending the application we may need to create new CRUD operations and assign permission to each action. You can create permissions separately but there is a simple command to generate all of those at once. There is an Authorizable class that is being used to check these role-permissions. Generate the permissions and add the Authorizable class to your controller and the application will handle access to each of the actions of the CRUD controller.
 
 ```php
 php artisan auth:permission authors
 ```
 
-If you run the command mentioned above, it will create the following permissions and also assign all the permissions to the `administrator` role. 
-List of permissions: `view_authors, add_authors, edit_authors, delete_authors, restore_authors`
+If you run the command mentioned above, it will create the following permissions: `view_authors, add_authors, edit_authors, delete_authors, restore_authors`
 
-These permissions adds the ability to the controller to perform related actions. 
+These permissions add the ability for the controller to perform related actions. 
 
+### Delete a permission
 
-A `Role` can be created from the application backend. Users with the `super admin` or `administrator` role can create new roles from backend. 
+To delete crud `permissions` set you have to use the command as mentioned below. 
 
-There is no ways to create, edit or delete any permission from the backend admin area. But you can use artisan commands to create new permissions and set of permissions for CRUD operations. 
+```php
+PHP auth:permission {name} {--remove}
+```
+
+## Create Permissions
+
+A `Role` can be created from the application backend. Users with the `super admin` or `administrator` role can create new roles from the backend. 
+
+There is no way to create, edit, or delete any permission from the backend admin area. But you can use artisan commands to create new permissions and sets of permissions for CRUD operations. 
 
 ## Creating roles and permissions with Artisan Commands
 
