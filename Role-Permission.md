@@ -17,7 +17,7 @@ There are two different approaches to creating roles and permissions. One approa
 While extending the application we may need to create new CRUD operations and assign permission to each action. You can create permissions separately but there is a simple command to generate all of those at once. There is an Authorizable class that is being used to check these role-permissions. Generate the permissions and add the Authorizable class to your controller and the application will handle access to each of the actions of the CRUD controller.
 
 ```php
-php artisan auth:permission authors
+php artisan auth:permissions authors
 ```
 
 If you run the command mentioned above, it will create the following permissions: `view_authors, add_authors, edit_authors, delete_authors, restore_authors`
@@ -29,7 +29,7 @@ These permissions add the ability for the controller to perform related actions.
 To delete crud `permissions` set you have to use the command as mentioned below. 
 
 ```php
-PHP auth:permission {name} {--remove}
+PHP auth:permissions {name} {--remove}
 ```
 
 ## Create Permissions
