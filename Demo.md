@@ -1,8 +1,8 @@
-Check the `Laravel Starter` form the following link. It is just a [straight installation](https://github.com/nasirkhan/laravel-starter/wiki/Installation) of the project without any modification.
+Check the Demo of `Laravel Starter` form at the following link. If you follow the [installation steps](https://github.com/nasirkhan/laravel-starter/wiki/Installation) you will get a website like this demo. 
 
 ### Demo URL
 
-http://laravel.nasirkhn.com
+https://laravel.nasirkhn.com
 
 ### Demo User Accounts
 
