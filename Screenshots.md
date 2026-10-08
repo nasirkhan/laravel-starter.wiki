@@ -1,10 +1,10 @@
-<img width="1920" height="913" alt="home dark" src="https://github.com/user-attachments/assets/fb57889b-b2d0-4995-8ab0-52718fc821a1" />
-<img width="1920" height="913" alt="home light" src="https://github.com/user-attachments/assets/96f4392a-6fe8-49ab-83a7-a0458cca6295" />
-<img width="1920" height="913" alt="login dark" src="https://github.com/user-attachments/assets/99b27a34-3139-4762-a535-a771dd5b14c3" />
-<img width="1920" height="913" alt="login light" src="https://github.com/user-attachments/assets/89b2f7b5-56f1-47ff-9e90-220597bb1121" />
-<img width="1920" height="1222" alt="dashboard light" src="https://github.com/user-attachments/assets/0e1a2097-8d47-42e4-bae3-874d3c5bcd03" />
-<img width="1920" height="1222" alt="dashboard dark" src="https://github.com/user-attachments/assets/9bc02ce0-9035-4315-a14d-5477c020f383" />
-<img width="1920" height="913" alt="settings light" src="https://github.com/user-attachments/assets/fcf5c24d-fa8c-465b-b3c2-8f9a0a691c43" />
-<img width="1920" height="913" alt="settings dark" src="https://github.com/user-attachments/assets/6f443dd1-9098-417f-ba88-bbb880949cde" />
-<img width="1920" height="4422" alt="posts light" src="https://github.com/user-attachments/assets/d1dc8bc5-c048-4a60-b8d5-90994e7e8c00" />
-<img width="1920" height="4422" alt="post dark" src="https://github.com/user-attachments/assets/41b791be-1e52-479c-ab64-ef657126842f" />
+<img alt="home dark" src="https://github.com/user-attachments/assets/fb57889b-b2d0-4995-8ab0-52718fc821a1" />
+<img alt="home light" src="https://github.com/user-attachments/assets/96f4392a-6fe8-49ab-83a7-a0458cca6295" />
+<img alt="login dark" src="https://github.com/user-attachments/assets/99b27a34-3139-4762-a535-a771dd5b14c3" />
+<img alt="login light" src="https://github.com/user-attachments/assets/89b2f7b5-56f1-47ff-9e90-220597bb1121" />
+<img alt="dashboard light" src="https://github.com/user-attachments/assets/0e1a2097-8d47-42e4-bae3-874d3c5bcd03" />
+<img alt="dashboard dark" src="https://github.com/user-attachments/assets/9bc02ce0-9035-4315-a14d-5477c020f383" />
+<img alt="settings light" src="https://github.com/user-attachments/assets/fcf5c24d-fa8c-465b-b3c2-8f9a0a691c43" />
+<img alt="settings dark" src="https://github.com/user-attachments/assets/6f443dd1-9098-417f-ba88-bbb880949cde" />
+<img alt="posts light" src="https://github.com/user-attachments/assets/d1dc8bc5-c048-4a60-b8d5-90994e7e8c00" />
+<img alt="post dark" src="https://github.com/user-attachments/assets/41b791be-1e52-479c-ab64-ef657126842f" />
